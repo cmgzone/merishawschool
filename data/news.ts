@@ -34,6 +34,164 @@ export type NewsItem = {
 
 export const newsItems: NewsItem[] = [
   {
+    title: "Apex Academy at KICC: Motorsport on the National Stage",
+    date: "30 November 2026",
+    image: "/images/news/facebook-apex-academy-kicc-2026-11-30.jpg",
+    excerpt:
+      "Our Apex Academy was out in full force at KICC, Nairobi, showcasing the thrill of motorsport and flying the Merishaw flag high.",
+    category: "Aviation",
+    slug: "apex-academy-kicc-motorsport-2026",
+    article: {
+      hero: {
+        eyebrow: "Apex Academy | KICC, Nairobi",
+        title: "Motorsport, skill and the Merishaw flag at KICC.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Our Apex Academy was out in full force at KICC, Nairobi, showcasing the thrill of motorsport and flying the Merishaw flag high.",
+        },
+        {
+          type: "paragraph",
+          text: "At Merishaw School, learning extends beyond the classroom. Through practical exposure our Morans build skill, confidence and composure in real settings.",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "2027 admissions are ongoing for Grade 7, 8, 9, 10, 11 and Form Four. Call or WhatsApp 0721 303 303.",
+        },
+      ],
+    },
+  },
+  {
+    title: "Merishaw School at the Affecto Half Marathon: Watoto Wasome",
+    date: "29 November 2026",
+    image: "/images/news/facebook-affecto-half-marathon-2026-11-29.jpg",
+    excerpt:
+      "We were delighted to be part of the Affecto Half Marathon, proudly flagging off the race live from KALRO Grounds, Muguga Forest, Kiambu.",
+    category: "Community",
+    slug: "merishaw-affecto-half-marathon-2026",
+    article: {
+      hero: {
+        eyebrow: "Affecto Half Marathon | Kiambu",
+        title: "Flagging off the race for a noble cause.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Merishaw School was delighted to be part of the Affecto Half Marathon, proudly flagging off the race live from KALRO Grounds, Muguga Forest, Kiambu.",
+        },
+        {
+          type: "paragraph",
+          text: "At Merishaw School, we believe in nurturing well-rounded Morans through education, discipline, leadership and community engagement. We proudly supported this noble cause while flying the Merishaw flag high.",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "Secure a place for your son at Merishaw School. Call or WhatsApp 0721 303 303.",
+        },
+      ],
+    },
+  },
+  {
+    title: "Mokaya Junior Visits the Home of the Boy Child",
+    date: "29 November 2026",
+    image: "/images/news/facebook-mokaya-junior-visit-2026-11-29.jpg",
+    excerpt:
+      "Mokaya Junior paid a visit to Merishaw School, the Home of the Boy Child, experiencing our learning environment.",
+    category: "Campus Visit",
+    slug: "mokaya-junior-visits-merishaw-2026",
+    article: {
+      hero: {
+        eyebrow: "Campus Visit | Merishaw School",
+        title: "Mokaya Junior visits the Home of the Boy Child.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Mokaya Junior paid a visit to the Home of the Boy Child. At Merishaw School, we provide a world-class learning environment that equips our Morans with global exposure, strong character, leadership skills and the values needed to become men of valour.",
+        },
+        {
+          type: "list",
+          items: [
+            "2027 admissions are ongoing.",
+            "We are admitting students in Grade 7, 8, 9, 10, 11 and Form Four.",
+            "Bring your son. Experience Merishaw. Raise a Moran of Valour.",
+          ],
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "Book a school tour and secure your son's place. Call or WhatsApp 0721 303 303.",
+        },
+      ],
+    },
+  },
+  {
+    title: "Mandarin Club: Learning a Global Language at Merishaw",
+    date: "28 November 2026",
+    image: "/images/news/facebook-mandarin-club-2026-11-28.jpg",
+    excerpt:
+      "Experience the vibrant world of Mandarin at Merishaw School, where our Mandarin Club opens doors to global opportunity.",
+    category: "Clubs",
+    slug: "mandarin-club-merishaw-2026",
+    article: {
+      hero: {
+        eyebrow: "Clubs | Mandarin Club",
+        title: "Ni hao from our Mandarin Club.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Experience the vibrant world of Mandarin at Merishaw School. Our Mandarin Club gives Morans the opportunity to learn a global language and discover a new culture.",
+        },
+        {
+          type: "paragraph",
+          text: "Join us for our Open Week and experience Merishaw first-hand with an exclusive VIP campus tour. Discover our world-class learning facilities, unique talents and endless opportunities.",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "2027 admissions are ongoing for Grade 7, 8, 9, 10, 11 and Form 4. Bring your son and experience the Merishaw difference. Call or WhatsApp 0721 303 303.",
+        },
+      ],
+    },
+  },
+  {
+    title: "Merishaw Morans on a Two-Week Educational Tour of Europe",
+    date: "28 November 2026",
+    image: "/images/news/facebook-morans-europe-tour-2026-11-28.jpg",
+    excerpt:
+      "Our Merishaw Morans, the International Diplomats, are exploring Europe on a two-week educational tour across the Netherlands, Austria, Germany and France.",
+    category: "Global Exposure",
+    slug: "morans-europe-educational-tour-2026",
+    article: {
+      hero: {
+        eyebrow: "Global Exposure | Europe Tour",
+        title: "Learning beyond borders: the International Diplomats in Europe.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Our Merishaw Morans, the International Diplomats, are exploring Europe on a two-week educational tour across the Netherlands, Austria, Germany and France.",
+        },
+        {
+          type: "paragraph",
+          text: "From the International Criminal Court (ICC), United Nations Office Vienna and the Kenyan Embassy to Vrije Universiteit Amsterdam and MUNISA, our boys are gaining firsthand exposure to global leadership, diplomacy and international affairs.",
+        },
+        {
+          type: "paragraph",
+          text: "Beyond the classroom, they have embraced European culture, historic landmarks and even experienced snowfall in temperatures dropping to -6C.",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "At Merishaw, we do not just prepare boys for the world; we give them the opportunity to experience it. Call or WhatsApp 0721 303 303.",
+        },
+      ],
+    },
+  },
+  {
     title: "Merishaw School Open Week: 23rd – 29th November",
     date: "23 November 2026",
     image: "/images/gallery-campus-administration-block.jpeg",
