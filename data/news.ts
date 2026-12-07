@@ -34,6 +34,40 @@ export type NewsItem = {
 
 export const newsItems: NewsItem[] = [
   {
+    title: "Merishaw Morans Return from Two-Week Europe Educational Tour",
+    date: "7 December 2026",
+    image: "/images/news/facebook-morans-return-2026-12-07.jpg",
+    excerpt:
+      "After a two-week educational tour across the Netherlands, Austria, Germany and France, our International Diplomats are back home, accompanied by Principal Mr. Caryl Aringo.",
+    category: "Global Exposure",
+    slug: "morans-return-europe-tour-2026",
+    article: {
+      hero: {
+        eyebrow: "Global Exposure | Europe Tour",
+        title: "Home from Europe: the International Diplomats return.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Our Morans are back in the country. After an incredible two-week educational tour across the Netherlands, Austria, Germany and France, the International Diplomats returned home to Merishaw School.",
+        },
+        {
+          type: "paragraph",
+          text: "The boys travelled accompanied by Mr. Caryl Aringo, Merishaw School Principal and Lead Principal of the Model United Nations Club. They return with invaluable experiences in global leadership, diplomacy and international affairs, drawn from visits to international institutions and from exploring European culture.",
+        },
+        {
+          type: "paragraph",
+          text: "From international institutions to experiencing snowfall, the tour was truly learning beyond borders. At Merishaw, we don't just prepare boys for the world; we give them the opportunity to experience it.",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "2027 admissions are ongoing for Grade 7, 8, 9, 10, 11 and Form Four. Call or WhatsApp 0721 303 303.",
+        },
+      ],
+    },
+  },
+  {
     title: "Apex Academy at KICC: Motorsport on the National Stage",
     date: "30 November 2026",
     image: "/images/news/facebook-apex-academy-kicc-2026-11-30.jpg",
