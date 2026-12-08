@@ -1099,62 +1099,6 @@ export default function AdminContentEditor({
             }))
           }
         />
-        <div className="rounded-md border border-brand-line bg-brand-cream p-4">
-          <h3 className="mb-1 font-serif text-xl font-semibold text-brand-ink">
-            Live chat (Tawk.to)
-          </h3>
-          <p className="mb-4 text-sm text-brand-muted">
-            Paste your Tawk.to embed URL or the full widget script to show a
-            live chat bubble on every page. Find it in your{" "}
-            <a
-              href="https://dashboard.tawk.to"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-brand-burgundy underline underline-offset-2"
-            >
-              Tawk.to dashboard
-            </a>{" "}
-            under Administration &gt; Channels &gt; Chat Widget. The widget URL
-            looks like:{" "}
-            <code className="rounded bg-white px-1.5 py-0.5 text-xs font-bold text-brand-ink">
-              https://embed.tawk.to/PROPERTY_ID/WIDGET_ID
-            </code>
-          </p>
-          <TextArea
-            label="Tawk.to widget embed"
-            value={content.site.tawkEmbedUrl}
-            placeholder="Paste https://embed.tawk.to/PROPERTY_ID/WIDGET_ID or the full Tawk.to script code"
-            rows={4}
-            onChange={(tawkEmbedUrl) =>
-              updateContent((current) => ({
-                ...current,
-                site: { ...current.site, tawkEmbedUrl },
-              }))
-            }
-          />
-          <div className="mt-5 grid gap-5 lg:grid-cols-2">
-            <Field
-              label="Tawk property ID"
-              value={content.site.tawkPropertyId}
-              onChange={(tawkPropertyId) =>
-                updateContent((current) => ({
-                  ...current,
-                  site: { ...current.site, tawkPropertyId },
-                }))
-              }
-            />
-            <Field
-              label="Tawk widget ID"
-              value={content.site.tawkWidgetId}
-              onChange={(tawkWidgetId) =>
-                updateContent((current) => ({
-                  ...current,
-                  site: { ...current.site, tawkWidgetId },
-                }))
-              }
-            />
-          </div>
-        </div>
       </div>
     );
   }

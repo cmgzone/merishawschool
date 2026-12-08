@@ -80,9 +80,6 @@ export type EditableSite = {
   socials: EditableSocials;
   partners: EditablePartner[];
   mapEmbed: string;
-  tawkEmbedUrl: string;
-  tawkPropertyId: string;
-  tawkWidgetId: string;
 };
 
 export type EditableStat = {
@@ -860,9 +857,6 @@ export const defaultAdminContent: EditableContent = {
     socials: { ...siteConfig.socials },
     partners: siteConfig.partners.map((partner) => ({ ...partner })),
     mapEmbed: siteConfig.mapEmbed,
-    tawkEmbedUrl: "",
-    tawkPropertyId: "",
-    tawkWidgetId: "",
   },
   home: {
     heroSlides: heroSlides.map((slide) => ({ ...slide })),

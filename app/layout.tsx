@@ -5,7 +5,6 @@ import AdmissionsPopup from "@/components/AdmissionsPopup";
 import FloatingSocialRail from "@/components/FloatingSocialRail";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import TawkChat from "@/components/TawkChat";
 import { getEditableContent } from "@/data/admin-content";
 import { seoDefaults, siteConfig } from "@/data/site";
 import "./globals.css";
@@ -94,11 +93,6 @@ gtag('js', new Date());`}
         </main>
         <Footer site={content.site} />
         <AdmissionsPopup />
-        <TawkChat
-          embedUrl={content.site.tawkEmbedUrl}
-          propertyId={content.site.tawkPropertyId}
-          widgetId={content.site.tawkWidgetId}
-        />
       </body>
     </html>
   );

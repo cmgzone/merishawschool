@@ -121,10 +121,10 @@ export default function AdmissionsPopup() {
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
             <Link
-              href="/admissions"
+              href="/contact"
               className="inline-flex items-center justify-center gap-2 rounded-md bg-brand-burgundy px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-burgundy/90"
             >
-              Start Application
+              Enquire Now
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <a
