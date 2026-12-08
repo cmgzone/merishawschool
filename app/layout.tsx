@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import Script from "next/script";
+import AdmissionsPopup from "@/components/AdmissionsPopup";
 import FloatingSocialRail from "@/components/FloatingSocialRail";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -92,6 +93,7 @@ gtag('js', new Date());`}
           {children}
         </main>
         <Footer site={content.site} />
+        <AdmissionsPopup />
         <TawkChat
           embedUrl={content.site.tawkEmbedUrl}
           propertyId={content.site.tawkPropertyId}
