@@ -8,9 +8,7 @@ import {
   cbeOverview,
   cbePathways,
   cbeStages,
-  curriculumTransition,
   facilities,
-  legacy844Principles,
   pillars,
   values,
 } from "@/data/academics";
@@ -270,7 +268,6 @@ export type EditableContent = {
     home: EditablePageHeader;
     about: EditablePageHeader;
     academics: EditablePageHeader;
-    legacy844: EditablePageHeader;
     admissions: EditablePageHeader;
     aviation: EditablePageHeader;
     clubs: EditablePageHeader;
@@ -405,16 +402,6 @@ export type EditableContent = {
     masterPlanIntro: EditableSectionIntro;
     masterPlanLayers: EditableTextCard[];
     visitCta: EditableCTA;
-  };
-  legacy844: {
-    transition: EditableSectionIntro & {
-      primaryAction: EditableButtonAction;
-      secondaryAction: EditableButtonAction;
-    };
-    highlights: string[];
-    principlesIntro: EditableSectionIntro;
-    principles: EditableTextCard[];
-    cta: EditableCTA;
   };
   sports: {
     intro: EditableMediaSection;
@@ -886,13 +873,6 @@ export const defaultAdminContent: EditableContent = {
         "Merishaw strengthens Competency-Based Education with facilities, resources, and infrastructure optimized for CBE.",
       image: "/images/hero-tuition-block.png",
     },
-    legacy844: {
-      eyebrow: "8-4-4 Curriculum",
-      title: "Focused support for Form 3 and Form 4 cohorts.",
-      description:
-        "A dedicated page for Merishaw learners completing the final 8-4-4 pathway with confidence, care, and preparation for the next step.",
-      image: "/images/hero-tuition-block.png",
-    },
     admissions: {
       eyebrow: "Admissions",
       title: "Begin your son's Merishaw journey.",
@@ -1096,8 +1076,7 @@ export const defaultAdminContent: EditableContent = {
       "Student's full name",
       "Parent's phone number",
       "Parent's email",
-      "Curriculum preference: 8.4.4 or CBE",
-      "8.4.4 options: Form 3 or Form 4",
+      "Curriculum preference: CBE",
       "CBE options: Grade 8, Grade 9, or Grade 10",
     ],
     processIntro: {
@@ -1345,39 +1324,6 @@ export const defaultAdminContent: EditableContent = {
       primaryLabel: "Book a Visit",
       secondaryHref: "/gallery",
       secondaryLabel: "View Gallery",
-    },
-  },
-  legacy844: {
-    transition: {
-      eyebrow: "Current cohorts",
-      title: curriculumTransition.title,
-      description: curriculumTransition.description,
-      primaryAction: {
-        href: "/admissions",
-        label: "Admissions Enquiry",
-      },
-      secondaryAction: {
-        href: "/academics",
-        label: "View CBE Academics",
-      },
-    },
-    highlights: [...curriculumTransition.highlights],
-    principlesIntro: {
-      eyebrow: "Core design principles",
-      title: "The structure behind the 8-4-4 pathway.",
-      description:
-        "This page keeps the 8-4-4 information separate from the CBE academics page so parents can review the legacy pathway clearly.",
-    },
-    principles: legacy844Principles.map((principle) => ({ ...principle })),
-    cta: {
-      eyebrow: "Next step",
-      title: "Speak with admissions about Form 3 and Form 4.",
-      description:
-        "Admissions can guide parents on the current 8-4-4 cohorts, placement, and the information needed for a complete enquiry.",
-      primaryHref: "/admissions",
-      primaryLabel: "Admissions",
-      secondaryHref: "/contact",
-      secondaryLabel: "Contact Us",
     },
   },
   sports: {

@@ -115,7 +115,7 @@ export default function AdmissionsPopup() {
             Limited slots available
           </p>
           <p className="mt-4 text-sm leading-7 text-brand-muted">
-            Places across our 8-4-4 and CBE pathways are filling up. Secure your
+            Places across our CBE pathways are filling up. Secure your
             son&apos;s place at Merishaw School and give him the chance to learn,
             lead and grow into a man of integrity and purpose.
           </p>

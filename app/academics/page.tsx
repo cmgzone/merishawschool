@@ -16,10 +16,6 @@ export const metadata: Metadata = {
 
 export default async function AcademicsPage() {
   const content = await getEditableContent();
-  const cbePrograms = content.academics.programs.filter(
-    (program) =>
-      !program.title.includes("8-4-4") && !program.title.includes("8.4.4"),
-  );
 
   return (
     <>
@@ -39,7 +35,7 @@ export default async function AcademicsPage() {
             description={content.academics.cbeIntro.description}
           />
           <div className="mt-10 grid gap-5 md:grid-cols-2">
-            {cbePrograms.map((program, index) => (
+            {content.academics.programs.map((program, index) => (
               <AcademicCard key={program.title} {...program} index={index} />
             ))}
           </div>

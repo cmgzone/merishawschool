@@ -1,11 +1,5 @@
 export const academicPrograms = [
   {
-    title: "8-4-4 Curriculum",
-    eyebrow: "Form 3 and Form 4",
-    description:
-      "Kenya's 8-4-4 system is being phased out as the final cohorts complete secondary school. Merishaw currently supports Form 3 and Form 4 learners through the transition.",
-  },
-  {
     title: "Competency-Based Education",
     eyebrow: "Grade 7-12",
     description:
@@ -16,35 +10,6 @@ export const academicPrograms = [
     eyebrow: "Student life",
     description:
       "A safe and caring residential environment supports academics, mentorship, sports, spiritual growth, creativity, and disciplined independence.",
-  },
-];
-
-export const curriculumTransition = {
-  title: "Kenya's education system is moving from 8-4-4 to CBE.",
-  description:
-    "The 8-4-4 model is officially being phased out and replaced by the Competency-Based Curriculum. The final KCPE examinations were held in 2023, and the remaining 8-4-4 learners will complete secondary school as the last cohorts progress through Form 3 and Form 4.",
-  highlights: [
-    "No new 8-4-4 classes are being admitted.",
-    "Merishaw currently has two 8-4-4 cohorts: Form 3 and Form 4.",
-    "The transition favours practical skills, core values, continuous assessment, and applied learning.",
-  ],
-};
-
-export const legacy844Principles = [
-  {
-    title: "Subject-based design",
-    description:
-      "Standardized syllabi were prescribed for every subject, with emphasis on theoretical knowledge and memorization.",
-  },
-  {
-    title: "Centralized evaluation",
-    description:
-      "Progression relied heavily on standardized, high-stakes national examinations at the end of primary and secondary cycles.",
-  },
-  {
-    title: "Academic progression",
-    description:
-      "The system aimed to prepare learners for white-collar and civil-service careers through identical nationwide content delivery.",
   },
 ];
 

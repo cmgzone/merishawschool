@@ -51,7 +51,7 @@ export const siteConfig = {
 
 export const stats = [
   { value: "Grade 7-12", label: "Junior and Senior Secondary" },
-  { value: "8.4.4 + CBE", label: "Curriculum pathways" },
+  { value: "CBE", label: "Curriculum pathways" },
   { value: "Residential", label: "Boys' high school experience" },
 ];
 

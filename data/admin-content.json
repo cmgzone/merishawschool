@@ -90,7 +90,7 @@
                                    "label":  "Junior and Senior Secondary"
                                },
                                {
-                                   "value":  "8.4.4 + CBE",
+                                   "value":  "CBE",
                                    "label":  "Curriculum pathways"
                                },
                                {
@@ -104,7 +104,7 @@
                                         "label":  "Junior and Senior Secondary pathways"
                                     },
                                     {
-                                        "value":  "8.4.4 + CBE",
+                                        "value":  "CBE",
                                         "label":  "National curriculum options"
                                     },
                                     {
@@ -119,7 +119,7 @@
                                    },
                                    {
                                        "title":  "Clear academic pathways",
-                                       "description":  "8.4.4 and Competency-Based Curriculum options help families choose a suitable route for Junior and Senior Secondary."
+                                       "description":  "Competency-Based Curriculum pathways help families choose a suitable route for Junior and Senior Secondary."
                                    },
                                    {
                                        "title":  "Premium residential environment",
@@ -427,11 +427,6 @@
     "academics":  {
                       "programs":  [
                                        {
-                                           "title":  "8-4-4 Curriculum",
-                                           "eyebrow":  "Form 3 and Form 4",
-                                           "description":  "Kenya\u0027s 8-4-4 system is being phased out as the final cohorts complete secondary school. Merishaw currently supports Form 3 and Form 4 learners through the transition."
-                                       },
-                                       {
                                            "title":  "Competency-Based Education",
                                            "eyebrow":  "Grade 7-12",
                                            "description":  "Competency-Based Education, often referred to as CBC, prioritizes practical skills, critical thinking, values, continuous assessment, and tailored career pathways."
@@ -514,8 +509,7 @@
                                                  "Student\u0027s full name",
                                                  "Parent\u0027s phone number",
                                                  "Parent\u0027s email",
-                                                 "Curriculum preference: 8.4.4 or CBE",
-                                                 "8.4.4 options: Form 3 or Form 4",
+                                                 "Curriculum preference: CBE",
                                                  "CBE options: Grade 8, Grade 9, or Grade 10"
                                              ],
                        "processIntro":  {

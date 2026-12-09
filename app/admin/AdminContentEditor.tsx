@@ -323,7 +323,6 @@ type PageHeaderKey = Exclude<keyof EditableContent["pages"], "comingSoon">;
 const pageHeaderConfigs = [
   { id: "about", label: "About" },
   { id: "academics", label: "Academics" },
-  { id: "legacy844", label: "8-4-4 Curriculum" },
   { id: "admissions", label: "Admissions" },
   { id: "aviation", label: "Aviation" },
   { id: "clubs", label: "Clubs" },
@@ -2083,129 +2082,6 @@ export default function AdminContentEditor({
             }))
           }
         />
-        <article className="rounded-md border border-brand-line bg-brand-cream p-4">
-          <h3 className="mb-4 font-serif text-xl font-semibold text-brand-ink">
-            8-4-4 transition
-          </h3>
-          <div className="grid gap-5">
-            <SectionIntroEditor
-              intro={content.legacy844.transition}
-              onChange={(transition) =>
-                updateContent((current) => ({
-                  ...current,
-                  legacy844: {
-                    ...current.legacy844,
-                    transition: {
-                      ...current.legacy844.transition,
-                      ...transition,
-                    },
-                  },
-                }))
-              }
-            />
-            <ButtonActionEditor
-              title="Primary action"
-              action={content.legacy844.transition.primaryAction}
-              onChange={(primaryAction) =>
-                updateContent((current) => ({
-                  ...current,
-                  legacy844: {
-                    ...current.legacy844,
-                    transition: {
-                      ...current.legacy844.transition,
-                      primaryAction,
-                    },
-                  },
-                }))
-              }
-            />
-            <ButtonActionEditor
-              title="Secondary action"
-              action={content.legacy844.transition.secondaryAction}
-              onChange={(secondaryAction) =>
-                updateContent((current) => ({
-                  ...current,
-                  legacy844: {
-                    ...current.legacy844,
-                    transition: {
-                      ...current.legacy844.transition,
-                      secondaryAction,
-                    },
-                  },
-                }))
-              }
-            />
-          </div>
-        </article>
-        <StringListEditor
-          title="8-4-4 highlights"
-          items={content.legacy844.highlights}
-          onAdd={() =>
-            updateContent((current) => ({
-              ...current,
-              legacy844: {
-                ...current.legacy844,
-                highlights: [...current.legacy844.highlights, "New highlight"],
-              },
-            }))
-          }
-          onChange={(highlights) =>
-            updateContent((current) => ({
-              ...current,
-              legacy844: { ...current.legacy844, highlights },
-            }))
-          }
-        />
-        <article className="rounded-md border border-brand-line bg-brand-cream p-4">
-          <h3 className="mb-4 font-serif text-xl font-semibold text-brand-ink">
-            8-4-4 principles intro
-          </h3>
-          <SectionIntroEditor
-            intro={content.legacy844.principlesIntro}
-            onChange={(principlesIntro) =>
-              updateContent((current) => ({
-                ...current,
-                legacy844: { ...current.legacy844, principlesIntro },
-              }))
-            }
-          />
-        </article>
-        <TextCardEditor
-          title="8-4-4 principles"
-          items={content.legacy844.principles}
-          onAdd={() =>
-            updateContent((current) => ({
-              ...current,
-              legacy844: {
-                ...current.legacy844,
-                principles: [
-                  ...current.legacy844.principles,
-                  { title: "New principle", description: "Add principle details." },
-                ],
-              },
-            }))
-          }
-          onChange={(principles) =>
-            updateContent((current) => ({
-              ...current,
-              legacy844: { ...current.legacy844, principles },
-            }))
-          }
-        />
-        <article className="rounded-md border border-brand-line bg-brand-cream p-4">
-          <h3 className="mb-4 font-serif text-xl font-semibold text-brand-ink">
-            8-4-4 CTA
-          </h3>
-          <CTAEditor
-            cta={content.legacy844.cta}
-            onChange={(cta) =>
-              updateContent((current) => ({
-                ...current,
-                legacy844: { ...current.legacy844, cta },
-              }))
-            }
-          />
-        </article>
         <div className="grid gap-4">
           <div className="flex items-center justify-between gap-3">
             <h3 className="font-serif text-2xl font-semibold text-brand-ink">

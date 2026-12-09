@@ -4,7 +4,7 @@ export const whoWeAreHighlights = [
     label: "Junior and Senior Secondary pathways",
   },
   {
-    value: "8.4.4 + CBE",
+    value: "CBE",
     label: "National curriculum options",
   },
   {
@@ -37,7 +37,7 @@ export const experiencePathways = [
     title: "Academic Pathways",
     eyebrow: "Learning",
     description:
-      "Explore 8.4.4, CBE, Senior School pathways, and the competencies behind Merishaw's future-ready academic model.",
+      "Explore CBE, Senior School pathways, and the competencies behind Merishaw's future-ready academic model.",
     image: "/images/pillar-stem.jpg",
     imageAlt: "Merishaw students in a STEM learning activity",
     href: "/academics",
@@ -84,7 +84,7 @@ export const whyChooseMerishaw = [
   {
     title: "Clear academic pathways",
     description:
-      "8.4.4 and Competency-Based Curriculum options help families choose a suitable route for Junior and Senior Secondary.",
+      "Competency-Based Curriculum pathways help families choose a suitable route for Junior and Senior Secondary.",
   },
   {
     title: "Premium residential environment",
@@ -148,7 +148,7 @@ export const faqs = [
   {
     question: "Which curriculum does the school offer?",
     answer:
-      "Merishaw offers the National Curriculum under 8.4.4 and the Competency-Based Curriculum for Junior and Senior Secondary learners.",
+      "Merishaw offers the Competency-Based Curriculum for Junior and Senior Secondary learners.",
   },
   {
     question: "Where is Merishaw School located?",

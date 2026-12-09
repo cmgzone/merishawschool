@@ -27,7 +27,6 @@ export const navigationGroups = [
     label: "Academics",
     href: "/academics",
     children: [
-      { label: "8-4-4 Curriculum", href: "/academics/844" },
       { label: "CBE Pathways", href: "/academics" },
       { label: "Six Pillars", href: "/academics" },
       { label: "Our Classrooms", href: "/our-classrooms" },
