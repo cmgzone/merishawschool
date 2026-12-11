@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import Script from "next/script";
 import AdmissionsPopup from "@/components/AdmissionsPopup";
+import AnnouncementBar from "@/components/AnnouncementBar";
 import FloatingSocialRail from "@/components/FloatingSocialRail";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -86,6 +87,7 @@ gtag('js', new Date());`}
         <a href="#main-content" className="skip-link">
           Skip to content
         </a>
+        <AnnouncementBar />
         <Navbar site={content.site} />
         <FloatingSocialRail socials={content.site.socials} />
         <main id="main-content" className="min-w-0 overflow-x-clip pb-24 lg:pb-0">
