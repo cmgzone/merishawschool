@@ -34,6 +34,45 @@ export type NewsItem = {
 
 export const newsItems: NewsItem[] = [
   {
+    title: "The Merishaw Experience: Open Week, 14–19 December",
+    date: "11 December 2026",
+    image: "/images/news/merishaw-open-week-2026-12-11.jpg",
+    excerpt:
+      "Merishaw School opens its doors for The Merishaw Experience – Open Week, 14–19 December. Come see, interact and reserve your child's space; 2027 admissions are ongoing for Grade 9-11 and Form 4.",
+    category: "Admissions",
+    slug: "merishaw-experience-open-week-december-2026",
+    article: {
+      hero: {
+        eyebrow: "Admissions 2027 | Open Week",
+        title: "The Merishaw Experience: Open Week, 14–19 December.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Families planning for 2027 are invited to The Merishaw Experience – Open Week at Merishaw School, running from 14th to 19th December 2026. The week is a chance to explore, interact and experience what makes Merishaw the right place for a boy to learn, grow and thrive.",
+        },
+        {
+          type: "paragraph",
+          text: "Visitors can come see the school, interact with the Merishaw team and reserve their child's space. 2027 admissions are ongoing for Grade 9-11 and Form 4.",
+        },
+        {
+          type: "paragraph",
+          text: "To plan a visit or ask about available places, call 0721 303 303 or 0731 303 350.",
+        },
+        {
+          type: "image",
+          src: "/images/news/merishaw-open-week-2026-12-11.jpg",
+          alt: "Aerial view of the Merishaw School learning block and campus grounds",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "2027 admissions are ongoing for Grade 9-11 and Form 4. Call 0721 303 303 or 0731 303 350.",
+        },
+      ],
+    },
+  },
+  {
     title: "Merishaw Morans Return from Two-Week Europe Educational Tour",
     date: "7 December 2026",
     image: "/images/news/facebook-morans-return-2026-12-07.jpg",
