@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Phone, X } from "lucide-react";
@@ -81,22 +80,6 @@ export default function AnnouncementBar() {
       className="bg-brand-burgundy text-white"
     >
       <div className="mx-auto flex max-w-7xl items-center gap-2 px-3 py-1.5 sm:gap-3 sm:px-6 lg:px-8">
-        <Link
-          href={OPEN_WEEK_HREF}
-          aria-hidden="true"
-          tabIndex={-1}
-          className="shrink-0"
-        >
-          <Image
-            src="/images/news/merishaw-open-week-2026-12-11.jpg"
-            alt=""
-            aria-hidden="true"
-            width={40}
-            height={40}
-            className="h-8 w-8 shrink-0 rounded-md border border-white/20 object-cover sm:h-10 sm:w-10"
-          />
-        </Link>
-
         <p className="min-w-0 flex-1 text-[11px] font-semibold leading-snug sm:text-xs">
           <span className="text-brand-gold">The Merishaw Experience</span>
           <span aria-hidden="true" className="mx-1.5 text-brand-gold">
