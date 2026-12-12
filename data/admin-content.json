@@ -509,8 +509,9 @@
                                                  "Student\u0027s full name",
                                                  "Parent\u0027s phone number",
                                                  "Parent\u0027s email",
-                                                 "Curriculum preference: CBE",
-                                                 "CBE options: Grade 8, Grade 9, or Grade 10"
+                                                 "Curriculum preference: CBE or Form 4",
+                                                 "CBE options: Grade 8, Grade 9, or Grade 10",
+                                                 "Form 4 option"
                                              ],
                        "processIntro":  {
                                             "eyebrow":  "Admissions Process",

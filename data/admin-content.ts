@@ -1076,8 +1076,9 @@ export const defaultAdminContent: EditableContent = {
       "Student's full name",
       "Parent's phone number",
       "Parent's email",
-      "Curriculum preference: CBE",
+      "Curriculum preference: CBE or Form 4",
       "CBE options: Grade 8, Grade 9, or Grade 10",
+      "Form 4 option",
     ],
     processIntro: {
       eyebrow: "Admissions Process",
