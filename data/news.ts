@@ -34,6 +34,45 @@ export type NewsItem = {
 
 export const newsItems: NewsItem[] = [
   {
+    title: "Self-Reliance in Practice: How Merishaw Handles Laundry and Personal Care",
+    date: "15 December 2026",
+    image: "/images/news/laundry-self-reliance-2026.jpg",
+    excerpt:
+      "In a video explainer, Merishaw School shares how laundry and personal care build self-reliance in its boys - from cleaning their own sports kit to the laundry room that cleans, irons and folds before returning items.",
+    category: "School Life",
+    slug: "laundry-personal-care-self-reliance-2026",
+    article: {
+      hero: {
+        eyebrow: "School Life | Character",
+        title: "Self-Reliance in Practice: How Merishaw Handles Laundry and Personal Care.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "In a video shared on its Facebook page on 15 December 2026, Merishaw School explained how laundry and personal care work at the school. Boys are allowed to do their own laundry if they want, and they are responsible for cleaning their own sports kit and personal effects, while the laundry room cleans, irons and folds items before delivering them back.",
+        },
+        {
+          type: "paragraph",
+          text: "The school describes the approach as an appropriate balance: students learn a practical, everyday skill and how to be self-reliant, while still receiving support where they need it. Keeping clothes clean and ready also removes the motivation behind theft, and helps the boys stay clean and well groomed at all times.",
+        },
+        {
+          type: "paragraph",
+          text: "By 17 December the video had drawn about 27,400 views and 403 reactions. Merishaw's 2027 admissions are ongoing; families can call 0721 303 303 for details.",
+        },
+        {
+          type: "image",
+          src: "/images/news/laundry-self-reliance-2026.jpg",
+          alt: "Cover image of Merishaw School's video on how laundry and personal care are handled",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "2027 admissions are ongoing for Grade 9-11 and Form 4. Call 0721 303 303 or 0731 303 350.",
+        },
+      ],
+    },
+  },
+  {
     title: "The Merishaw Experience: Open Week, 14–19 December",
     date: "11 December 2026",
     image: "/images/news/merishaw-open-week-2026-12-11.jpg",
