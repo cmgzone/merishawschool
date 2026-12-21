@@ -7,7 +7,7 @@ import { useSyncExternalStore } from "react";
 
 const DISMISS_KEY = "merishaw-open-week-announcement-dismissed";
 const DISMISS_EVENT = "merishaw:open-week-announcement-dismissed";
-const OPEN_WEEK_HREF = "/news/merishaw-experience-open-week-december-2026";
+const ADMISSIONS_HREF = "/admissions";
 const PHONE_DISPLAY = "0721 303 303";
 const PHONE_HREF = "tel:+254721303303";
 
@@ -44,7 +44,7 @@ function getServerSnapshot() {
 }
 
 /**
- * Slim, dismissible Open Week announcement.
+ * Slim, dismissible admissions announcement.
  *
  * Rendered above the navbar site-wide except on admin routes. Dismissal is
  * remembered in localStorage, and the bar renders nothing until the client
@@ -76,28 +76,20 @@ export default function AnnouncementBar() {
 
   return (
     <aside
-      aria-label="Open Week announcement"
+      aria-label="Admissions announcement"
       className="bg-brand-burgundy text-white"
     >
       <div className="mx-auto flex max-w-7xl items-center gap-2 px-3 py-1.5 sm:gap-3 sm:px-6 lg:px-8">
         <p className="min-w-0 flex-1 text-[11px] font-semibold leading-snug sm:text-xs">
-          <span className="text-brand-gold">The Merishaw Experience</span>
-          <span aria-hidden="true" className="mx-1.5 text-brand-gold">
-            ·
-          </span>
-          <span>Open Week, 14–19 December</span>
-          <span aria-hidden="true" className="mx-1.5 text-brand-gold">
-            ·
-          </span>
           <span className="sm:hidden">Admissions ongoing: CBE &amp; Form 4</span>
           <span className="hidden sm:inline">
             Admissions ongoing for CBE and Form 4
           </span>
           <Link
-            href={OPEN_WEEK_HREF}
+            href={ADMISSIONS_HREF}
             className="ml-1.5 inline-flex items-center gap-1 whitespace-nowrap rounded-sm font-bold text-brand-gold underline decoration-brand-gold/60 underline-offset-2 transition hover:text-white hover:decoration-white focus:outline-none focus:ring-2 focus:ring-brand-gold sm:ml-2"
           >
-            Reserve your space <span aria-hidden="true">→</span>
+            Enquire now <span aria-hidden="true">→</span>
           </Link>
         </p>
 
