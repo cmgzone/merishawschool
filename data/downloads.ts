@@ -1,7 +1,7 @@
 export const downloads = [
   {
-    title: "2026 Fee Structure",
-    description: "2026 school fee structure for parent review.",
+    title: "2027 Fee Structure",
+    description: "2027 school fee structure for parent review.",
     href: "/docs/merishaw-current-fee-structure.pdf",
     type: "PDF",
     isLocal: true,
