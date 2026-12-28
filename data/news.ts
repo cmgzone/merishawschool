@@ -34,6 +34,36 @@ export type NewsItem = {
 
 export const newsItems: NewsItem[] = [
   {
+    title: "Kisumu Breakfast with the Principal at Acacia Premier Hotel",
+    date: "28 December 2026",
+    image: "/images/gallery-campus-view.jpg",
+    excerpt:
+      "Merishaw School's Principal hosts a breakfast for Kisumu families at Acacia Premier Hotel on Monday 28 December from 8.00am - a chance to interact, inquire and reserve places ahead of the 2027 intake.",
+    category: "Admissions",
+    slug: "kisumu-breakfast-principal-2026",
+    article: {
+      hero: {
+        eyebrow: "Admissions | Kisumu",
+        title: "Kisumu Breakfast with the Principal at Acacia Premier Hotel.",
+      },
+      blocks: [
+        {
+          type: "paragraph",
+          text: "The Principal of Merishaw School hosts a breakfast for Kisumu families at Acacia Premier Hotel on the morning of Monday 28 December 2026, from 8.00am. The invitation, shared on the school's Facebook page, asks guests to come interact, inquire and reserve places for their sons.",
+        },
+        {
+          type: "paragraph",
+          text: "The breakfast is part of Merishaw's outreach beyond Nairobi and Kajiado - meeting families where they are and answering questions about boarding life, learning and the 2027 intake. Merishaw's 2027 admissions are ongoing; families can call 0721 303 303 or 0731 303 350 for details.",
+        },
+        {
+          type: "cta",
+          title: "Admissions are open & ongoing",
+          text: "2027 admissions are ongoing for Grade 9-11 and Form 4. Call 0721 303 303 or 0731 303 350.",
+        },
+      ],
+    },
+  },
+  {
     title: "Self-Reliance in Practice: How Merishaw Handles Laundry and Personal Care",
     date: "15 December 2026",
     image: "/images/news/laundry-self-reliance-2026.jpg",
